@@ -1,9 +1,6 @@
 <h1>
   <a href="https://dianadorozhai.github.io/DianaDorozhAI/">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-cover.png">
-      <img src="./assets/profile-cover.gif" width="900" alt="AI/ML Product Manager · Product Builder">
-    </picture>
+    <img src="./assets/profile-cover.png" width="900" alt="AI/ML Product Manager · Product Builder">
   </a>
 </h1>
 
