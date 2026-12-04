@@ -4,13 +4,11 @@
   </a>
 </h1>
 
-[Open the interactive profile](https://dianadorozhai.github.io/DianaDorozhAI/)
-
 I build AI products from prototype to production, with a focus on AI agents and business process automation. I start with the decisions people need to make and turn them into workflows they can try in a working product.
 
 My work includes taking a restaurant operations platform from requirements and MVP into ongoing development as CPTO. My master’s degree in psychology informs how I design AI interactions, especially when people need to review an output or make a decision.
 
-[LinkedIn](https://www.linkedin.com/in/diana-dorozh) · [Telegram](https://t.me/DianaDorozh)
+[LinkedIn](https://www.linkedin.com/in/diana-dorozh)
 
 ## Queflow
 
