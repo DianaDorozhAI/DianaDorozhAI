@@ -1,7 +1,5 @@
 <h1>
-  <a href="https://dianadorozhai.github.io/DianaDorozhAI/">
-    <img src="./assets/profile-cover.png" width="900" alt="AI/ML Product Manager · Product Builder">
-  </a>
+  <img src="./assets/profile-cover.png" width="900" alt="AI/ML Product Manager · Product Builder">
 </h1>
 
 I build AI products from prototype to production, with a focus on AI agents and business process automation. I start with the decisions people need to make and turn them into workflows they can try in a working product.
