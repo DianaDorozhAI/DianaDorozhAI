@@ -1,48 +1,35 @@
-<h1>
-  <img src="./assets/profile-cover.png" width="900" alt="AI/ML Product Manager · Product Builder">
-</h1>
+![AI/ML Product Manager · Product Builder](assets/profile-cover.png)
 
-I build AI products from prototype to production, with a focus on AI agents and business process automation. I start with the decisions people need to make and turn them into workflows they can try in a working product.
+My background in psychology informs how I design AI workflows around human decisions.
 
-My work includes taking a restaurant operations platform from requirements and MVP into ongoing development as CPTO. My master’s degree in psychology informs how I design AI interactions, especially when people need to review an output or make a decision.
+## Focus Areas
 
-[LinkedIn](https://www.linkedin.com/in/diana-dorozh)
+<p><picture>
+  <source media="(max-width: 930px)" srcset="assets/focus-compact.svg">
+  <img src="assets/focus.svg" alt="Product discovery: Turn business needs into testable hypotheses. AI workflows: Design agent workflows with human review built in. Prototyping: Build working MVPs and test them in real scenarios.">
+</picture></p>
 
-## Queflow
+## Tech Stack
 
-I built a self-hosted task board and CRM where teams can delegate work to AI agents. The brief, draft, optional AI review, and team decision stay on the same task. The team can approve an output or request changes, and each attempt stays in the task history.
+<p><picture>
+  <source media="(max-width: 930px)" srcset="assets/stack-compact.svg">
+  <img src="assets/stack.svg" alt="Web: TypeScript, JavaScript, CSS, React, Next.js, Tailwind CSS. Back end &amp; data: Python, FastAPI, PostgreSQL, SQLite, Redis. AI &amp; computer vision: MCP, Claude API, Gemini API, OpenCV, ONNX Runtime Web.">
+</picture></p>
 
-[Walkthrough](https://dianadorozhai.github.io/queflow-app/) · [Repository](https://github.com/DianaDorozhAI/queflow-app) · [Releases](https://github.com/DianaDorozhAI/queflow-app/releases/latest)
+<details>
+<summary>Full development stack</summary>
 
-## Other projects
+- **Languages and web standards** · Python, TypeScript, JavaScript, HTML, CSS, SQL
+- **Web and UI** · React, Next.js, Vite, Tailwind CSS, TanStack Query, Recharts, shadcn/ui, Framer Motion, PWA
+- **Back end, agents and integrations** · FastAPI, Node.js, Express, Pydantic, Uvicorn, REST API, iiko API, MCP, Claude API, Gemini API
+- **Data and storage** · PostgreSQL, SQLite, Redis, SQLAlchemy, Alembic, asyncpg, PgBouncer, PostgreSQL Full-Text Search, Supabase
+- **Computer vision and ML** · OpenCV, NumPy, MobileNetV2, scikit-learn, ONNX, ONNX Runtime Web, ZXing, YOLOv8n, ByteTrack, RTSP
+- **Infrastructure and quality** · Docker, Docker Compose, Yandex Cloud, Yandex Serverless Containers, Yandex Object Storage, Yandex Managed PostgreSQL, Vercel, GitHub Actions, Playwright, Vitest, pytest, Sentry
 
-### Contact lens kit verification
+</details>
 
-A browser MVP that compares barcodes in a photo against a reference layout. When a barcode is unreadable, a model estimates whether the slot is occupied. Uncertain results go to manual review.
-
-[Try the MVP](https://dianadorozhai.github.io/lens-box-verification/) · [Repository](https://github.com/DianaDorozhAI/lens-box-verification)
-
-### NYQVRA
-
-A local password and passphrase generator that explains how the settings affect resistance to guessing. Available on the web, as an offline archive, and as a Windows app.
-
-[Open the generator](https://dianadorozhai.github.io/nyqvra/) · [Repository](https://github.com/DianaDorozhAI/nyqvra)
-
-### fitsaibot
-
-A Telegram Mini App demo for a fictional fitness club. It lets members browse the schedule, book a class, and open their membership pass.
-
-[Open the demo](https://dianadorozhai.github.io/fitness-club-mini-app/) · [Repository](https://github.com/DianaDorozhAI/fitness-club-mini-app)
-
-## Languages in public repositories
-
-<p>
-  <img src="https://www.typescriptlang.org/branding/ts-logo-512.svg" width="40" height="40" alt="TypeScript">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" width="40" height="40" alt="JavaScript">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/CSS-Next/logo.css/main/css.svg" width="40" height="40" alt="CSS">
-</p>
+<details>
+<summary>All seven languages by bytes and share</summary>
 
 | Language | Bytes | Share |
 | --- | ---: | ---: |
@@ -54,6 +41,8 @@ A Telegram Mini App demo for a fictional fitness club. It lets members browse th
 | Dockerfile | 1,145 | 0.08% |
 | Mako | 621 | 0.04% |
 
-GitHub Linguist snapshot of the four featured project repositories, taken December 4, 2026. Shares are based on the bytes counted by Linguist. [REST API method](https://docs.github.com/en/rest/repos/repos#list-repository-languages)
+GitHub Linguist snapshot of four public project repositories, December 4, 2026. [How GitHub counts bytes](https://docs.github.com/en/rest/repos/repos#list-repository-languages)
 
-[Queflow](https://api.github.com/repos/DianaDorozhAI/queflow-app/languages) · [Lens kit verification](https://api.github.com/repos/DianaDorozhAI/lens-box-verification/languages) · [NYQVRA](https://api.github.com/repos/DianaDorozhAI/nyqvra/languages) · [fitsaibot](https://api.github.com/repos/DianaDorozhAI/fitness-club-mini-app/languages)
+</details>
+
+[2026 GitHub activity](https://github.com/DianaDorozhAI?tab=overview&from=2026-01-01&to=2026-12-31)
