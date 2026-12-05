@@ -7,7 +7,7 @@
   <img src="assets/product-focus.svg" alt="Product Development. I design, build, and ship AI products, then improve them after release. Requirements, build, release, and improvement. Workflow Automation. Map handoffs and decisions to find which steps can be automated. AI Agents and Human Review. Give agents clear tasks and build in review, approval, and revision.">
 </picture></p>
 
-## Tech Stack
+## Tech Stack in My Projects
 
 <p><picture>
   <source media="(max-width: 930px)" srcset="assets/tech-stack-compact.svg">
