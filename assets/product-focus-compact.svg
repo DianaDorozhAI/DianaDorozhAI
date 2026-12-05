@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="439" viewBox="0 0 400 439" font-family="Segoe UI, system-ui, sans-serif"><!-- Tabler Icons, v3.55.0, https://github.com/tabler/tabler-icons
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+--><defs>
+      <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="53" y1="13" x2="309" y2="13"><stop stop-color="#b9a2ff"/><stop offset="1" stop-color="#77bfff"/></linearGradient>
+    </defs><rect x=".5" y=".5" width="399" height="179" rx="12" fill="#0d1117" stroke="#403953"/><g transform="translate(19 20) scale(1.25000)" fill="none" stroke="#decbff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+  <path d="M5 16h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
+  <path d="M15 12h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1" />
+  <path d="M15 4h4a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" /></g><text x="59" y="43" font-size="27" fill="#f3f0fa" font-weight="650">Product Development</text><text x="20" y="79" font-size="17" fill="#dfd8ea" font-weight="400">I design, build, and ship AI products,</text><text x="20" y="103" font-size="17" fill="#dfd8ea" font-weight="400">then improve them after release.</text><g transform="translate(19 118)"><path d="M53 13H309" stroke="url(#signal)" stroke-width="2"/><circle cx="53" cy="13" r="9" fill="none" stroke="#c3b9dd" opacity=".45"/><circle cx="53" cy="13" r="3.5" fill="#c3b9dd"/><g text-anchor="middle"><text x="53" y="43" font-size="14" fill="#e2daf4" font-weight="550">Requirements</text></g><circle cx="139" cy="13" r="9" fill="none" stroke="#c8b3ee" opacity=".45"/><circle cx="139" cy="13" r="3.5" fill="#c8b3ee"/><g text-anchor="middle"><text x="139" y="43" font-size="14" fill="#e2daf4" font-weight="550">Build</text></g><circle cx="224" cy="13" r="9" fill="none" stroke="#b8c5ff" opacity=".45"/><circle cx="224" cy="13" r="3.5" fill="#b8c5ff"/><g text-anchor="middle"><text x="224" y="43" font-size="14" fill="#e2daf4" font-weight="550">Release</text></g><circle cx="309" cy="13" r="9" fill="none" stroke="#9acfff" opacity=".45"/><circle cx="309" cy="13" r="3.5" fill="#9acfff"/><g text-anchor="middle"><text x="309" y="43" font-size="14" fill="#e2daf4" font-weight="550">Improve</text></g></g><g transform="translate(0 190)"><rect x=".5" y=".5" width="399" height="118" rx="12" fill="#0d1117" stroke="#344454"/><g transform="translate(18 18) scale(1.08333)" fill="none" stroke="#b4d7ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+  <path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4" />
+  <path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5" /></g><text x="54" y="39" font-size="23" fill="#f3f0fa" font-weight="650">Workflow Automation</text><text x="54" y="68" font-size="16" fill="#dfd8e9" font-weight="400">Map handoffs and decisions to find</text><text x="54" y="91" font-size="16" fill="#dfd8e9" font-weight="400">which steps can be automated.</text></g><g transform="translate(0 319)"><rect x=".5" y=".5" width="399" height="118" rx="12" fill="#0d1117" stroke="#423958"/><g transform="translate(18 18) scale(1.08333)" fill="none" stroke="#d2c3ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4" />
+  <path d="M15 19l2 2l4 -4" /></g><text x="54" y="39" font-size="23" fill="#f3f0fa" font-weight="650">AI Agents &amp; Human Review</text><text x="54" y="68" font-size="16" fill="#dfd8e9" font-weight="400">Give agents clear tasks and build in</text><text x="54" y="91" font-size="16" fill="#dfd8e9" font-weight="400">review, approval, and revision.</text></g></svg>
