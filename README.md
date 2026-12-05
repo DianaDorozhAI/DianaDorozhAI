@@ -6,7 +6,7 @@ My background in psychology informs how I design AI workflows around human decis
 
 <p><picture>
   <source media="(max-width: 930px)" srcset="assets/focus-compact.svg">
-  <img src="assets/focus.svg" alt="Product discovery: Turn business needs into testable hypotheses. AI workflows: Design agent workflows with human review built in. Prototyping: Build working MVPs and test them in real scenarios.">
+  <img src="assets/focus.svg" alt="Product Development. Turn business requirements into a working MVP, then build and improve the product. Workflow Automation. Map handoffs and decisions to find which steps can be automated. AI Agents and Human Review. Give agents clear tasks and build in review, approval, and revision.">
 </picture></p>
 
 ## Tech Stack
@@ -44,5 +44,3 @@ My background in psychology informs how I design AI workflows around human decis
 GitHub Linguist snapshot of four public project repositories, December 4, 2026. [How GitHub counts bytes](https://docs.github.com/en/rest/repos/repos#list-repository-languages)
 
 </details>
-
-[2026 GitHub activity](https://github.com/DianaDorozhAI?tab=overview&from=2026-01-01&to=2026-12-31)
