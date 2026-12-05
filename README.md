@@ -1,7 +1,5 @@
 ![AI/ML Product Manager · Product Builder](assets/profile-cover.png)
 
-My background in psychology informs how I design AI workflows around human decisions.
-
 ## Focus Areas
 
 <p><picture>
