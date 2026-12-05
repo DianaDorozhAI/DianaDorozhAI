@@ -5,8 +5,8 @@ My background in psychology informs how I design AI workflows around human decis
 ## Focus Areas
 
 <p><picture>
-  <source media="(max-width: 930px)" srcset="assets/focus-compact.svg">
-  <img src="assets/focus.svg" alt="Product Development. Turn business requirements into a working MVP, then build and improve the product. Workflow Automation. Map handoffs and decisions to find which steps can be automated. AI Agents and Human Review. Give agents clear tasks and build in review, approval, and revision.">
+  <source media="(max-width: 930px)" srcset="assets/focus-areas-compact.svg">
+  <img src="assets/focus-areas.svg" alt="Product Development. Turn business requirements into a working MVP, then build and improve the product. Workflow Automation. Map handoffs and decisions to find which steps can be automated. AI Agents and Human Review. Give agents clear tasks and build in review, approval, and revision.">
 </picture></p>
 
 ## Tech Stack
